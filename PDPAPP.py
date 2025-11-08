@@ -99,7 +99,7 @@ predicted_score = (INTERCEPT +
                    (LMM_ALIGN_IDEO_INTERACTION * is_aligned_dummy * is_liberal_dummy) +
                    (LMM_VAL_IDEO_INTERACTION * is_positive_dummy * is_liberal_dummy))
 
-# Cap the score at 10 and 1 [This really is not needed but just in case in future code]
+
 predicted_score = min(max(predicted_score, 1.0), 10.0)
 
 # Results Dashboard
